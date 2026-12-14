@@ -330,7 +330,8 @@
         {
           "alliance": "Chaos",
           "faction": "Thousand Sons",
-          "badge": "chaos_grand_cruiser"
+          "badge": "chaos_grand_cruiser",
+          "name": "Warlock's Plan"
         }
       ],
       "destroyed": false
@@ -353,7 +354,10 @@
             "type": "Staging Grounds",
             "alliance": "Imperium"
           },
-          "empty",
+          {
+            "type": "Fortification Line",
+            "alliance": "Chaos"
+          },
           "empty"
         ]
       },
@@ -388,7 +392,7 @@
         "Chaos": 4
       },
       "infrastructure": {
-        "maxSlots": 3,
+        "maxSlots": 2,
         "slots": [
           {
             "type": "Chaos Stronghold",
@@ -397,8 +401,7 @@
           {
             "type": "Fortification Line",
             "alliance": "Chaos"
-          },
-          "empty"
+          }
         ]
       },
       "terrain": "Tomb Complex & Delvesite Facility",
