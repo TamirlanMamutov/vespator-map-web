@@ -500,7 +500,7 @@
       "x": 870,
       "y": 820,
       "powerLevels": {
-        "Imperium": 3,
+        "Imperium": 4,
         "Xenos": 4,
         "Chaos": 4
       },
@@ -509,7 +509,7 @@
         "slots": [
           {
             "type": "Fortification Line",
-            "alliance": "Chaos"
+            "alliance": "Imperium"
           },
           {
             "type": "Staging Grounds",
